@@ -54,7 +54,7 @@ public class RegressionParamProvider implements ParamProvider {
 
 As the next step we have to specify the network configuration we want to deploy. We can use the simple pre-built ones for simple tasks.
 
-We can built the network with the specified `ParamProivder` and `NetworkProvider` and start the commandline interface using the 'Predictor' :
+We can built the network with the specified `ParamProivder` and `NetworkProvider` and start the commandline interface using the 'Predictor': 
 
 ```java 
 public class RegressionExample {
@@ -69,3 +69,12 @@ public class RegressionExample {
 }
 ```
 
+We did not use a custom 'NetworkProvider' in the example above. We used the pre-implemented 'SimpleSingleLayerNetworkProvider' which does not provide any hidden layer. 
+
+You can adjust learning rate and activation function while using those pre-defined 'NetworkProvider':
+
+```java
+.setNetworkProvider(new SimpleSingleLayerNetworkProvider()
+                .setLearningRate(0.1f)
+                .setActivationFunction("tanh"))
+```
