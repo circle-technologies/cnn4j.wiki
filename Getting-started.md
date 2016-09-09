@@ -81,8 +81,25 @@ You can adjust learning rate and activation function while using those pre-defin
 
 ## The Commander
 The Commander is the commandline interface to controll the network. You can use the following commands
-
+```
 usage: save
  -f,--file <arg>   The folder path to store the network in
  -u,--update       Flag indicating that a previously stored network is
                    allowed to be overwritten
+
+usage: restore
+ -f,--file <arg>
+
+
+usage: train
+ -d,--dir <arg>    Path to directory to read in: Reads all files in the
+ -e,--epochs <e>   Number of epochs
+ -f,--file <arg>   Filepath to a single file to read
+ -w,--web-ui
+	
+usage: eval
+specify dir (-d) or file (-f)
+
+```
+
+You will be able to simply add commands in further beta version.
