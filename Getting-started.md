@@ -103,3 +103,6 @@ specify dir (-d) or file (-f)
 ```
 
 You will be able to simply add commands in further beta version.
+
+## Bugs
+* Exit command does not work correctly (we will fix this later)
