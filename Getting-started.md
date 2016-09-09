@@ -22,3 +22,7 @@ Currently the Framework has a very simple concept: You have json data containing
         "output": 244
       }
     ]
+
+
+
+You have to provide a `ParamProvider `to tell the framework in which data you are interested in
