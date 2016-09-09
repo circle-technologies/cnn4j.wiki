@@ -10,7 +10,7 @@ You can contact us via sellmair (at) outlook . de for any help.
 ## Usage
 Currently the Framework has a very simple concept: You have json data containing input variables and output variables in an array. A simple example of data descriping a sum would be:
 
-    `[
+    [
       {
         "first_input": 300,
         "seocind_input": 105,
@@ -21,4 +21,4 @@ Currently the Framework has a very simple concept: You have json data containing
         "seocind_input": 44,
         "output": 244
       }
-   ]`
+   ]
