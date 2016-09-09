@@ -51,3 +51,21 @@ public class RegressionParamProvider implements ParamProvider {
 
 ```
 
+
+As the next step we have to specify the network configuration we want to deploy. We can use the simple pre-built ones for simple tasks.
+
+We can built the network with the specified `ParamProivder` and `NetworkProvider` and start the commandline interface using the 'Predictor' :
+
+```java 
+public class RegressionExample {
+    public static void main(String[] args) {
+        NetworkContext context = new Predictor()
+                .setParamProvider(new RegressionParamProvider())
+                .setNetworkProvider(new SimpleSingleLayerNetworkProvider())
+                .build();
+
+        context.getCommander().setVerbose(false);
+    }
+}
+```
+
