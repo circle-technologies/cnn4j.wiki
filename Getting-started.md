@@ -33,7 +33,7 @@ You have to provide a `ParamProvider `to tell the framework in which data you ar
 In this example a param provider would look like this:
 
 
-
+'''java
     package com.circle_technologies.cnn4j.example;
 
     import com.circle_technologies.cnn4j.predictive.network.Params; 
@@ -51,3 +51,4 @@ In this example a param provider would look like this:
             return new SimpleParams(new String[]{"first_input", "second_input"}, new String[]{"output"});
         }
     }
+'''
