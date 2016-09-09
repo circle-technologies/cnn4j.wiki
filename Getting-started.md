@@ -100,6 +100,8 @@ You can adjust learning rate and activation function while using those pre-defin
                 .setActivationFunction("tanh"))
 ```
 
+**And this is all. You created a nerual network within 10 lines of code. Happy training!**
+
 ## The Commander
 The Commander is the commandline interface to controll the network. You can use the following commands
 ```
