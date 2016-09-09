@@ -78,3 +78,11 @@ You can adjust learning rate and activation function while using those pre-defin
                 .setLearningRate(0.1f)
                 .setActivationFunction("tanh"))
 ```
+
+## The Commander
+The Commander is the commandline interface to controll the network. You can use the following commands
+
+usage: save
+ -f,--file <arg>   The folder path to store the network in
+ -u,--update       Flag indicating that a previously stored network is
+                   allowed to be overwritten
