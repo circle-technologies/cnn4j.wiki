@@ -21,4 +21,4 @@ Currently the Framework has a very simple concept: You have json data containing
         "seocind_input": 44,
         "output": 244
       }
-   ]
+    ]
