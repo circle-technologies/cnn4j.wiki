@@ -25,7 +25,7 @@ It is a framework for very fast deployment of neural networks using deeplearning
 ```
 
 ## Setting up
-### Adding the circle technologies repository to your project
+### Add the circle technologies repository to your project
 ```xml
     <repositories>
         <repository>
@@ -34,6 +34,38 @@ It is a framework for very fast deployment of neural networks using deeplearning
         </repository>
     </repositories>
 ``` 
+
+### Add cnn4j as dependency 
+```xml
+        <dependency>
+            <groupId>com.circle-technologies</groupId>
+            <artifactId>cnn4j</artifactId>
+            <version>0.2-alpha</version>
+        </dependency>
+```
+
+### Chose your processing power
+deeplearning4j provides the possibility of training networks with your nvidia gpu using cuda. You can choose between native cpu or gpu processing by choosing **one** of the following dependencies. 
+
+#### Native processing (should always work)
+
+```xml
+     <dependency>
+            <groupId>org.nd4j</groupId>
+            <artifactId>nd4j-native-platform</artifactId>
+            <version>0.5.0</version>
+        </dependency>
+```
+
+#### OR GPU based processing (CUDA)
+
+```xml
+        <dependency>
+            <groupId>org.nd4j</groupId>
+            <artifactId>nd4j-cuda-7.5-platform</artifactId>
+            <version>0.5.0</version>
+        </dependency>
+```
 You can contact us via sellmair (at) outlook . de for any help. 
 
 ## Usage
