@@ -25,7 +25,15 @@ It is a framework for very fast deployment of neural networks using deeplearning
 ```
 
 ## Setting up
-Download the newest .jar realease and import it as library in your IDE. Maven support might come with beta version. 
+### Adding the circle technologies repository to your project
+```xml
+    <repositories>
+        <repository>
+            <id>circle-os</id>
+            <url>http://circle-technologies.com:8080/repository/circle-os/</url>
+        </repository>
+    </repositories>
+``` 
 You can contact us via sellmair (at) outlook . de for any help. 
 
 ## Usage
